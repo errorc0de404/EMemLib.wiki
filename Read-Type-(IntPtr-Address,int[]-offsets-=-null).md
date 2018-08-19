@@ -1,6 +1,7 @@
-## Function description : Read<Type>(IntPtr Address,int[] offsets)
+## Function description : Read<Type>(IntPtr Address,int[] offsets = null)
 
 ### How to use
+* Parameter 'offsets' is optional.
 * Address without offset : m.Read<Type>(pAddress)
 * Address with offset : m.Read<Type>(pAddress, int[] { offsets })
 
