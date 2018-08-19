@@ -2,7 +2,7 @@
 
 ### How to use
 * Parameter 'offsets' is optional.
-* Address without offset : Write<Type>(IntPtr Address,Type data,int[] offsets = null)
+* Address without offset : Write<Type>(IntPtr Address,Type data)
 * Address with offset : Write<Type>(IntPtr Address,Type data,int[] offsets = null)
 
 
